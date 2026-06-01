@@ -52,8 +52,8 @@ const DATE_LOCALES: Record<Locale, string> = {
   zh: 'zh-CN',
 }
 const DEFAULT_PROFILE: DesktopProfilePreferences = {
-  displayName: 'cc-haha',
-  subtitle: '',
+  displayName: 'Claude Code SF',
+  subtitle: 'github.com/1013739046-coder/ClaudeCodeSF',
   avatarFile: null,
   avatarUpdatedAt: null,
 }
